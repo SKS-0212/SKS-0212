@@ -1,28 +1,28 @@
-<h1 align="center">Hi 👋, I'm Sachin Kumar Singh</h1>
-<h3 align="center">A passionate Full stack developer from India</h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img alt="Sachin Kumar Singh" src="assets/hero-light.svg" width="100%"></picture>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sks-0212&label=Profile%20views&color=0e75b6&style=flat" alt="sks-0212" /> </p>
+I'm a software engineer at Medoc Health IT, where I build healthcare software with Flutter and Spring Boot. After hours I learn Rust by building things.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sks-0212" alt="sks-0212" /></a> </p>
+<br>
 
-- 🌱 I’m currently learning **Spring Boot**
+<a href="https://github.com/SKS-0212/SKS-0212.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rustfolio-dark.svg"><img alt="Rustfolio: builds my portfolio from GitHub" src="assets/rustfolio-light.svg" width="270"></picture></a>
+<a href="https://github.com/SKS-0212/quick-launch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quick-launch-dark.svg"><img alt="Quick Launch: opens projects from the keyboard" src="assets/quick-launch-light.svg" width="270"></picture></a>
+<a href="https://github.com/SKS-0212/pong"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pong-dark.svg"><img alt="Pong: speeds up every rally" src="assets/pong-light.svg" width="270"></picture></a>
 
-- 📫 How to reach me **sachinkumarsingh0212.dev@gmail.com**
+<br>
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1fJjXq7VKZ2xukORtE0DfmDi5CRTVbb1D/view?usp=sharing](https://drive.google.com/file/d/1fJjXq7VKZ2xukORtE0DfmDi5CRTVbb1D/view?usp=sharing)
+<!-- learning:start -->
+<a href="https://github.com/SKS-0212/backend-first-principles-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-dark.svg"><img alt="Backend from first principles, in Rust" src="assets/track-light.svg" width="326"></picture></a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/sachin-kumar-singh-371710230/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/sachin-kumar-singh-371710230/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sachinkumarsingh0212" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sachinkumarsingh0212" height="30" width="40" /></a>
-</p>
+<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-05.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-1-dark.svg"><img alt="Day 5: Status codes, ETag and 304, gzip, keep-alive, a thread per client" src="assets/note-1-light.svg" width="270"></picture></a>
+<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-04.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-2-dark.svg"><img alt="Day 4: Methods, idempotency and CORS: headers, full bodies, answering a preflight" src="assets/note-2-light.svg" width="270"></picture></a>
+<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-03.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-3-dark.svg"><img alt="Day 3: HTTP is text: reading and parsing a real request" src="assets/note-3-light.svg" width="270"></picture></a>
+<!-- learning:end -->
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+<br>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sks-0212&show_icons=true&locale=en&layout=compact" alt="sks-0212" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sks-0212&show_icons=true&locale=en" alt="sks-0212" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sks-0212&" alt="sks-0212" /></p>
-
+<a href="https://sks-0212.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img alt="Portfolio" src="assets/link-portfolio-light.svg" width="128"></picture></a>
+<a href="https://sks-0212.github.io/assets/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-resume-dark.svg"><img alt="Resume" src="assets/link-resume-light.svg" width="128"></picture></a>
+<a href="https://x.com/sks_0212"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img alt="X" src="assets/link-x-light.svg" width="128"></picture></a>
+<a href="https://www.linkedin.com/in/sachin-kumar-singh-371710230/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img alt="LinkedIn" src="assets/link-linkedin-light.svg" width="128"></picture></a>
+<a href="https://www.leetcode.com/sachinkumarsingh0212"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-leetcode-dark.svg"><img alt="LeetCode" src="assets/link-leetcode-light.svg" width="128"></picture></a>
+<a href="mailto:sachinkumarsingh0212.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img alt="Email" src="assets/link-email-light.svg" width="128"></picture></a>

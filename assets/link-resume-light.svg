@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 46" width="128" height="46" role="img">
+  <title>RESUME</title>
+  <style>
+    .light { animation: slide 9s cubic-bezier(.6,0,.2,1) 0.35s infinite; }
+    @keyframes slide { 0%, 70%, 100% { transform: translateX(0); } 82%, 88% { transform: translateX(102px); } }
+    @media (prefers-reduced-motion: reduce) { .light { animation: none; } }
+  </style>
+  <path d="M0 4H118" stroke="#c4cad1" stroke-width="2"/>
+  <path class="light" d="M0 4H16" stroke="#d9480f" stroke-width="4"/>
+  <g transform="translate(1.5 21) scale(.165)" stroke="#1f2328"><clipPath id="clip-RESUME"><rect x="-20" y="-6.5" width="498" height="85"/></clipPath><g clip-path="url(#clip-RESUME)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M0 86V0H34A18 18 0 0 1 34 36H0M28 36L54 88"/><path pathLength="1" transform="translate(80 0)" d="M46 0H0V72H46M0 36H40"/><path pathLength="1" transform="translate(154 0)" d="M54 0H18A18 18 0 0 0 18 36H36A18 18 0 0 1 36 72H0"/><path pathLength="1" transform="translate(236 0)" d="M0 -14V46A26 26 0 0 0 52 46V-14"/><path pathLength="1" transform="translate(316 0)" d="M0 86V13C0 -3 13 -4 18 9L34 54L50 9C55 -4 68 -3 68 13V86"/><path pathLength="1" transform="translate(412 0)" d="M46 0H0V72H46M0 36H40"/></g></g>
+</svg>
