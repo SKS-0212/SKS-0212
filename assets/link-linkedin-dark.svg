@@ -6,6 +6,6 @@
     @media (prefers-reduced-motion: reduce) { .light { animation: none; } }
   </style>
   <path d="M0 4H118" stroke="#3d444d" stroke-width="2"/>
-  <path class="light" d="M0 4H16" stroke="#ff6a2b" stroke-width="4"/>
+  <path class="light" d="M0 4H16" stroke="#00f0ff" stroke-width="4"/>
   <g transform="translate(1.5 21) scale(.165)" stroke="#e6edf3"><clipPath id="clip-LINKEDIN"><rect x="-20" y="-6.5" width="544" height="85"/></clipPath><g clip-path="url(#clip-LINKEDIN)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M0 -14V72H44"/><path pathLength="1" transform="translate(72 0)" d="M0 -14V86"/><path pathLength="1" transform="translate(100 0)" d="M0 86V13C0 -3 13 -4 18 8L38 64C43 76 56 75 56 59V-14"/><path pathLength="1" transform="translate(184 0)" d="M0 -14V86M56 -14L14 36L56 86M0 36H14"/><path pathLength="1" transform="translate(264 0)" d="M46 0H0V72H46M0 36H40"/><path pathLength="1" transform="translate(338 0)" d="M0 0H26A28 28 0 0 1 54 28V44A28 28 0 0 1 26 72H0Z"/><path pathLength="1" transform="translate(420 0)" d="M0 -14V86"/><path pathLength="1" transform="translate(448 0)" d="M0 86V13C0 -3 13 -4 18 8L38 64C43 76 56 75 56 59V-14"/></g></g>
 </svg>

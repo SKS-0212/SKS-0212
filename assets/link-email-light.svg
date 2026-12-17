@@ -6,6 +6,6 @@
     @media (prefers-reduced-motion: reduce) { .light { animation: none; } }
   </style>
   <path d="M0 4H118" stroke="#c4cad1" stroke-width="2"/>
-  <path class="light" d="M0 4H16" stroke="#d9480f" stroke-width="4"/>
+  <path class="light" d="M0 4H16" stroke="#e4002b" stroke-width="4"/>
   <g transform="translate(1.5 21) scale(.165)" stroke="#1f2328"><clipPath id="clip-EMAIL"><rect x="-20" y="-6.5" width="366" height="85"/></clipPath><g clip-path="url(#clip-EMAIL)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M46 0H0V72H46M0 36H40"/><path pathLength="1" transform="translate(74 0)" d="M0 86V13C0 -3 13 -4 18 9L34 54L50 9C55 -4 68 -3 68 13V86"/><path pathLength="1" transform="translate(170 0)" d="M-5 88L21 8Q28 -8 35 8L61 88"/><path pathLength="1" transform="translate(254 0)" d="M0 -14V86"/><path pathLength="1" transform="translate(282 0)" d="M0 -14V72H44"/></g></g>
 </svg>

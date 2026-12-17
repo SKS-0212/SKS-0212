@@ -5,8 +5,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const THEMES = {
-  dark: { ink: "#e6edf3", soft: "#9198a1", dim: "#3d444d", accent: "#ff6a2b" },
-  light: { ink: "#1f2328", soft: "#59636e", dim: "#c4cad1", accent: "#d9480f" },
+  dark: { ink: "#e6edf3", soft: "#9198a1", dim: "#3d444d", accent: "#00f0ff" },
+  light: { ink: "#1f2328", soft: "#59636e", dim: "#c4cad1", accent: "#e4002b" },
 };
 
 const FONT = `font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"`;

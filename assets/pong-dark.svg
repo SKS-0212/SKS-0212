@@ -11,7 +11,7 @@
   </style>
   <path d="M14 60L334 118L14 34L334 96L14 60" fill="none" stroke="#3d444d" stroke-width="2" stroke-dasharray="2 8"/>
   <path class="left" d="M5 -22V22" stroke="#e6edf3" stroke-width="9"/><path class="right" d="M346 -22V22" stroke="#e6edf3" stroke-width="9"/>
-  <circle class="ball" r="7" fill="#ff6a2b"/>
+  <circle class="ball" r="7" fill="#00f0ff"/>
   <text x="0" y="192" font-size="25" font-weight="600" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Pong</text>
   <text x="0" y="218" font-size="18" fill="#9198a1" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Speeds up every rally</text>
 </svg>

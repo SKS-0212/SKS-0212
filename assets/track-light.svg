@@ -2,5 +2,5 @@
   <title>Backend from first principles, in Rust. The 74-day track on the dial.</title>
   <text x="0" y="17" font-size="16.5" font-weight="600" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Backend from first principles, in Rust</text>
   <text x="0" y="40" font-size="13.5" fill="#59636e" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">The 74-day track on the dial</text>
-  <path d="M314 16l9 -9M315 7h8v8" fill="none" stroke="#d9480f" stroke-width="2"/>
+  <path d="M314 16l9 -9M315 7h8v8" fill="none" stroke="#e4002b" stroke-width="2"/>
 </svg>
