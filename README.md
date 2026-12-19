@@ -13,9 +13,9 @@ I'm a software engineer at Medoc Health IT, where I build healthcare software wi
 <!-- learning:start -->
 <a href="https://github.com/SKS-0212/backend-first-principles-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-dark.svg"><img alt="Backend from first principles, in Rust" src="assets/track-light.svg" width="326"></picture></a>
 
-<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-05.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-1-dark.svg"><img alt="Day 5: Status codes, ETag and 304, gzip, keep-alive, a thread per client" src="assets/note-1-light.svg" width="270"></picture></a>
-<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-04.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-2-dark.svg"><img alt="Day 4: Methods, idempotency and CORS: headers, full bodies, answering a preflight" src="assets/note-2-light.svg" width="270"></picture></a>
-<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-03.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-3-dark.svg"><img alt="Day 3: HTTP is text: reading and parsing a real request" src="assets/note-3-light.svg" width="270"></picture></a>
+<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-06.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-1-dark.svg"><img alt="Day 6: Routing: a hand-written router with /users/:id, queries, 404 and 405" src="assets/note-1-light.svg" width="270"></picture></a>
+<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-05.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-2-dark.svg"><img alt="Day 5: Status codes, ETag and 304, gzip, keep-alive, a thread per client" src="assets/note-2-light.svg" width="270"></picture></a>
+<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-04.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-3-dark.svg"><img alt="Day 4: Methods, idempotency and CORS: headers, full bodies, answering a preflight" src="assets/note-3-light.svg" width="270"></picture></a>
 <!-- learning:end -->
 
 <br>
