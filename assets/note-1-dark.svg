@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 129" width="270" height="129" role="img">
-  <title>Day 6. Routing: a hand-written router with /users/:id, queries, 404 and 405</title>
+  <title>Day 7. Recap of week 1: Allow header, 201 Created, the server's README</title>
   <path d="M0 4H254" stroke="#00f0ff" stroke-width="2"/>
-  <g transform="translate(2 22) scale(.34)" stroke="#00f0ff"><clipPath id="clip-06"><rect x="-20" y="-6.5" width="164" height="85"/></clipPath><g clip-path="url(#clip-06)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M24 0A24 24 0 0 0 0 24V48A24 24 0 0 0 48 48V24A24 24 0 0 0 24 0Z"/><path pathLength="1" transform="translate(76 0)" d="M44 0H24A24 24 0 0 0 0 24V52A20 20 0 0 0 20 72H28A20 20 0 0 0 28 32H0"/></g></g>
+  <g transform="translate(2 22) scale(.34)" stroke="#00f0ff"><clipPath id="clip-07"><rect x="-20" y="-6.5" width="164" height="85"/></clipPath><g clip-path="url(#clip-07)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M24 0A24 24 0 0 0 0 24V48A24 24 0 0 0 48 48V24A24 24 0 0 0 24 0Z"/><path pathLength="1" transform="translate(76 0)" d="M0 0H48L10 86"/></g></g>
   <path d="M244 31l9 -9M245 22h8v8" fill="none" stroke="#00f0ff" stroke-width="2"/>
-  <text x="0" y="72" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Routing: a hand-written router</text>
-  <text x="0" y="93" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">with /users/:id, queries, 404 and</text>
-  <text x="0" y="114" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">405</text>
+  <text x="0" y="72" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Recap of week 1: Allow header,</text>
+  <text x="0" y="93" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">201 Created, the server's README</text>
 </svg>
