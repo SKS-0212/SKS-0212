@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 129" width="270" height="129" role="img">
-  <title>Day 8. axum: the same routes in 37 lines, extractors, nested routes, async and await</title>
+  <title>Day 10. Snippet CRUD kept in memory: shared state with Arc&lt;RwLock&gt;, 201, 200, 204 and 404</title>
   <path d="M0 4H254" stroke="#3d444d" stroke-width="2"/>
-  <g transform="translate(2 22) scale(.34)" stroke="#9198a1"><clipPath id="clip-08"><rect x="-20" y="-6.5" width="164" height="85"/></clipPath><g clip-path="url(#clip-08)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M24 0A24 24 0 0 0 0 24V48A24 24 0 0 0 48 48V24A24 24 0 0 0 24 0Z"/><path pathLength="1" transform="translate(76 0)" d="M18 36A18 18 0 0 1 18 0H30A18 18 0 0 1 30 36H18A18 18 0 0 0 18 72H30A18 18 0 0 0 30 36"/></g></g>
+  <g transform="translate(2 22) scale(.34)" stroke="#9198a1"><clipPath id="clip-10"><rect x="-20" y="-6.5" width="142" height="85"/></clipPath><g clip-path="url(#clip-10)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M6 0H26V86"/><path pathLength="1" transform="translate(54 0)" d="M24 0A24 24 0 0 0 0 24V48A24 24 0 0 0 48 48V24A24 24 0 0 0 24 0Z"/></g></g>
   <path d="M244 31l9 -9M245 22h8v8" fill="none" stroke="#9198a1" stroke-width="2"/>
-  <text x="0" y="72" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">axum: the same routes in 37</text>
-  <text x="0" y="93" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">lines, extractors, nested routes,</text>
-  <text x="0" y="114" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">async and await</text>
+  <text x="0" y="72" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Snippet CRUD kept in memory:</text>
+  <text x="0" y="93" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">shared state with Arc&lt;RwLock&gt;,</text>
+  <text x="0" y="114" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">201, 200, 204 and 404</text>
 </svg>
