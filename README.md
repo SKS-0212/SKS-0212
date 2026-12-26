@@ -13,9 +13,9 @@ I'm a software engineer at Medoc Health IT, where I build healthcare software wi
 <!-- learning:start -->
 <a href="https://github.com/SKS-0212/backend-first-principles-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-dark.svg"><img alt="Backend from first principles, in Rust" src="assets/track-light.svg" width="326"></picture></a>
 
-<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-11.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-1-dark.svg"><img alt="Day 11: Auth part 1: sessions vs tokens, signup with argon2 inside spawn_blocking, 409 and 422" src="assets/note-1-light.svg" width="270"></picture></a>
-<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-10.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-2-dark.svg"><img alt="Day 10: Snippet CRUD kept in memory: shared state with Arc&lt;RwLock&gt;, 201, 200, 204 and 404" src="assets/note-2-light.svg" width="270"></picture></a>
-<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-09.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-3-dark.svg"><img alt="Day 9: Serialization: serde, JSON in and out of axum, 415 vs 400 vs 422, JSON vs binary" src="assets/note-3-light.svg" width="270"></picture></a>
+<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-12.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-1-dark.svg"><img alt="Day 12: Auth part 2: login with a session cookie and a JWT, /me, logout, an AuthUser extractor" src="assets/note-1-light.svg" width="270"></picture></a>
+<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-11.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-2-dark.svg"><img alt="Day 11: Auth part 1: sessions vs tokens, signup with argon2 inside spawn_blocking, 409 and 422" src="assets/note-2-light.svg" width="270"></picture></a>
+<a href="https://github.com/SKS-0212/backend-first-principles-rust/blob/HEAD/notes/day-10.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/note-3-dark.svg"><img alt="Day 10: Snippet CRUD kept in memory: shared state with Arc&lt;RwLock&gt;, 201, 200, 204 and 404" src="assets/note-3-light.svg" width="270"></picture></a>
 <!-- learning:end -->
 
 <br>

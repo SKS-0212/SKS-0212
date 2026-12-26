@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 129" width="270" height="129" role="img">
-  <title>Day 10. Snippet CRUD kept in memory: shared state with Arc&lt;RwLock&gt;, 201, 200, 204 and 404</title>
+  <title>Day 11. Auth part 1: sessions vs tokens, signup with argon2 inside spawn_blocking, 409 and 422</title>
   <path d="M0 4H254" stroke="#c4cad1" stroke-width="2"/>
-  <g transform="translate(2 22) scale(.34)" stroke="#59636e"><clipPath id="clip-10"><rect x="-20" y="-6.5" width="142" height="85"/></clipPath><g clip-path="url(#clip-10)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M6 0H26V86"/><path pathLength="1" transform="translate(54 0)" d="M24 0A24 24 0 0 0 0 24V48A24 24 0 0 0 48 48V24A24 24 0 0 0 24 0Z"/></g></g>
+  <g transform="translate(2 22) scale(.34)" stroke="#59636e"><clipPath id="clip-11"><rect x="-20" y="-6.5" width="120" height="85"/></clipPath><g clip-path="url(#clip-11)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M6 0H26V86"/><path pathLength="1" transform="translate(54 0)" d="M6 0H26V86"/></g></g>
   <path d="M244 31l9 -9M245 22h8v8" fill="none" stroke="#59636e" stroke-width="2"/>
-  <text x="0" y="72" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Snippet CRUD kept in memory:</text>
-  <text x="0" y="93" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">shared state with Arc&lt;RwLock&gt;,</text>
-  <text x="0" y="114" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">201, 200, 204 and 404</text>
+  <text x="0" y="72" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Auth part 1: sessions vs tokens,</text>
+  <text x="0" y="93" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">signup with argon2 inside</text>
+  <text x="0" y="114" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">spawn_blocking, 409 and 422</text>
 </svg>
