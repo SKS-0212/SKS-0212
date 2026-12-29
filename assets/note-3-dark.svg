@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 129" width="270" height="129" role="img">
-  <title>Day 13. Auth part 3: timing leak fixed with a dummy hash, roles, an AdminUser extractor for 401 vs 403, API keys hashed with SHA-256</title>
+  <title>Day 14. Recap of week 2: 15 auth tests with oneshot, argon2 optimized in debug builds, clippy clean</title>
   <path d="M0 4H254" stroke="#3d444d" stroke-width="2"/>
-  <g transform="translate(2 22) scale(.34)" stroke="#9198a1"><clipPath id="clip-13"><rect x="-20" y="-6.5" width="142" height="85"/></clipPath><g clip-path="url(#clip-13)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M6 0H26V86"/><path pathLength="1" transform="translate(54 0)" d="M0 0H30A18 18 0 0 1 30 36H10M30 36A18 18 0 0 1 30 72H0"/></g></g>
+  <g transform="translate(2 22) scale(.34)" stroke="#9198a1"><clipPath id="clip-14"><rect x="-20" y="-6.5" width="144" height="85"/></clipPath><g clip-path="url(#clip-14)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M6 0H26V86"/><path pathLength="1" transform="translate(54 0)" d="M36 86V0L0 48H50"/></g></g>
   <path d="M244 31l9 -9M245 22h8v8" fill="none" stroke="#9198a1" stroke-width="2"/>
-  <text x="0" y="72" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Auth part 3: timing leak fixed</text>
-  <text x="0" y="93" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">with a dummy hash, roles, an</text>
-  <text x="0" y="114" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">AdminUser extractor for 401 vs…</text>
+  <text x="0" y="72" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Recap of week 2: 15 auth tests</text>
+  <text x="0" y="93" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">with oneshot, argon2 optimized in</text>
+  <text x="0" y="114" font-size="14.5" fill="#e6edf3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">debug builds, clippy clean</text>
 </svg>
