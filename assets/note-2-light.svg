@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 129" width="270" height="129" role="img">
-  <title>Day 15. Validation part 1: syntactic, semantic and type checks; Email and SnippetTitle newtypes with TryFrom (parse, don't validate), 422 at the door</title>
+  <title>Day 16. Validation part 2: trim and lowercase before checking, a Password type, every error at once with a Validate trait and a ValidJson&lt;T&gt; extractor, JSON 422</title>
   <path d="M0 4H254" stroke="#c4cad1" stroke-width="2"/>
-  <g transform="translate(2 22) scale(.34)" stroke="#59636e"><clipPath id="clip-15"><rect x="-20" y="-6.5" width="142" height="85"/></clipPath><g clip-path="url(#clip-15)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M6 0H26V86"/><path pathLength="1" transform="translate(54 0)" d="M48 0H0V32H28A20 20 0 0 1 28 72H0"/></g></g>
+  <g transform="translate(2 22) scale(.34)" stroke="#59636e"><clipPath id="clip-16"><rect x="-20" y="-6.5" width="142" height="85"/></clipPath><g clip-path="url(#clip-16)" fill="none" stroke-width="13" stroke-linejoin="round"><path pathLength="1" transform="translate(0 0)" d="M6 0H26V86"/><path pathLength="1" transform="translate(54 0)" d="M44 0H24A24 24 0 0 0 0 24V52A20 20 0 0 0 20 72H28A20 20 0 0 0 28 32H0"/></g></g>
   <path d="M244 31l9 -9M245 22h8v8" fill="none" stroke="#59636e" stroke-width="2"/>
-  <text x="0" y="72" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Validation part 1: syntactic,</text>
-  <text x="0" y="93" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">semantic and type checks; Email</text>
-  <text x="0" y="114" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">and SnippetTitle newtypes with…</text>
+  <text x="0" y="72" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Validation part 2: trim and</text>
+  <text x="0" y="93" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">lowercase before checking, a</text>
+  <text x="0" y="114" font-size="14.5" fill="#1f2328" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Password type, every error at…</text>
 </svg>
